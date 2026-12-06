@@ -30,7 +30,7 @@ window.WEDDING_DATA = {
     dateShort: "09 · 02 · 2027",
     timeLabel: "Sehra Bandhi · 4:00 AM | Dep. of Barat · 5:00 AM",
     muhurthamLabel: "Wedding Ceremony · 10th Feb 2027",
-    footerDateLocation: "10 · 02 · 2027 · Saharanpur (U.P.)",
+    footerDateLocation: "09 · 02 · 2027 · Saharanpur (U.P.)",
   },
 
   venue: {
